@@ -1,3 +1,23 @@
+@font-face {
+    font-display: swap;
+    font-family: 'Unkempt';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/unkempt-v22-latin-regular.woff2') format('woff2');
+}
+@font-face {
+    font-display: swap;
+    font-family: 'Unkempt-bold';
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/unkempt-v22-latin-700.woff2') format('woff2');
+}
+
+:root {
+    --couleur-principale: #0b400a;
+    --couleur-fond: rgb(154, 224, 154, 0.2);
+}
+
 *,
 *::before,
 *::after {
@@ -5,12 +25,27 @@
 }
 
 body {
-    font-family: system-ui, sans-serif;
+    font-family: "Unkempt", system-ui, sans-serif;
     font-size: 1.125rem;
-    line-height: 1.5;
+    line-height: 2;
     color: darkslategray;
-    background-color: whitesmoke;
+    background-color: var(--couleur-fond);
     margin: 6px;
+}
+
+h1, h2 {
+    color: var(--couleur-principale);
+    text-align: center;
+}
+
+h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: 1.5rem;
 }
 
 img {
@@ -19,10 +54,16 @@ img {
     height: auto;
 }
 
-a {
-    color: steelblue;
+
+
+header,
+footer {
+    background-color: darkseagreen;
+    font-style: italic;
+    color: black;
+
 }
 
-a:hover {
-    color: midnightblue;
+nav a, footer a {
+    color: var(--couleur-principale);
 }
